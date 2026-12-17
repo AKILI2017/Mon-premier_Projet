@@ -142,3 +142,11 @@ h1 span { color: var(--teal); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* Pages complémentaires */
+.content-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+.content-grid .info-card { min-height:150px; }
+nav { flex-wrap:wrap; gap:12px 18px; }
+nav a { font-size:12px; }
+@media (max-width:800px) { nav { gap:8px 14px; } }
+@media (max-width:620px) { nav { flex-wrap:nowrap; gap:18px; } .content-grid { grid-template-columns:1fr; } }
